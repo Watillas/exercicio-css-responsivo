@@ -1,0 +1,108 @@
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family:"Funnel Display", sans-serif;
+}
+
+body{background-color: rgb(213, 213, 253);}
+
+
+h1{color: brown;}
+header{padding: 16px 0;
+background-color: rgb(32, 46, 250);}
+
+header nav li{
+    display: inline;
+    margin-left: 16px;
+}
+
+header nav li a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.container{
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header .container,
+#sobre .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+section .container{ 
+    align-items: flex-start;
+}
+
+section { 
+    padding: 24px 0;
+}
+
+section h2 { 
+    margin-bottom: 16px;
+}
+
+section p {
+    margin-bottom: 8px;
+}
+
+section img {
+     margin-right: 32px;
+}
+
+#sobre img{
+    max-width: 800px;
+}
+
+#produtos img{
+    max-width: 250px;
+}
+
+.lista-produtos{
+    display: inline-flex;
+}
+
+
+.lista-produtos{
+    list-style: none;
+}
+
+.lista-produtos li h3{
+    margin: 16px 0 ;
+
+}
+
+button{
+    padding: 10px;
+}
+
+footer{ padding: 16px 0;
+        text-align: center;
+        background-color:blue;
+        color: brown;
+}
+
+@media screen and (max-width:767px) {
+    *{padding: 5px 0;
+    }
+    .container{max-width: 90%;}
+    .container img {width: 250px;}
+    #sobre .container{display: block;}
+    .lista-produtos{display: block;}
+}
+
+@media screen and (min-width: 767px) and (max-width:1023px) {
+    .container{max-width: 90%;}
+    #sobre .container{display: block;}
+   .lista-produtos {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 colunas */
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+}
